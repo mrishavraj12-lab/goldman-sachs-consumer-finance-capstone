@@ -1,0 +1,6 @@
+borrower,grade,loan_amount,term_months,int_rate_pct,installment,annual_income,pti_pct,purpose,home_ownership,income_verification,employment_years
+Borrower 1,B,10000.0,36,9.17,318.79001,75000.0,5.1,other,RENT,Not Verified,0.0
+Borrower 2,E,35000.0,60,21.49,956.54999,85000.0,13.5,debt_consolidation,MORTGAGE,Verified,3.0
+Borrower 3,C,24575.0,60,15.8,595.01001,55500.0,12.9,debt_consolidation,RENT,Verified,2.0
+Borrower 4,A,10000.0,36,7.26,309.97,59950.0,6.2,credit_card,RENT,Source Verified,10.0
+Borrower 5,E,28000.0,60,26.77,851.15002,49000.0,20.8,major_purchase,RENT,Verified,10.0

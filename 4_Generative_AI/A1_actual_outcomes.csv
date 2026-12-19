@@ -1,0 +1,6 @@
+borrower,actual_outcome
+Borrower 1,Fully Paid
+Borrower 2,Fully Paid
+Borrower 3,Charged Off
+Borrower 4,Charged Off
+Borrower 5,Late (31-120 days)
